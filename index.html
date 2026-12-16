@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy and Terms of Use for Paws Up The Palm (vn.daemonstack.pawsupthepalm) by Daemon Stack.">
+  <meta name="theme-color" content="#FFF9EC">
+  <title>Privacy Policy &amp; Terms - Paws Up The Palm | Daemon Stack</title>
+  <style>
+    :root {
+      --bg-paper: #FFF9EC;
+      --bg-warm: #F7F1E1;
+      --card-bg: #FFFDF7;
+      --subcard-bg: #FBF6EA;
+      --card-border: #DFD2BE;
+      --card-border-strong: #C9B79C;
+      --header-sage: #E8F5E0;
+      --header-sage-border: #BFDDB3;
+      --text-heading: #3A261A;
+      --text-main: #4A3325;
+      --text-muted: #765B49;
+      --palm-green: #3D9A50;
+      --palm-green-ink: #2A7A3B;
+      --peach-coral: #E87E58;
+      --peach-coral-ink: #C4532D;
+      --sun-amber: #D98A1C;
+      --wood-brown: #543928;
+      --shadow: 0 12px 32px rgba(58, 38, 26, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(61, 154, 80, 0.11), transparent 36%),
+        radial-gradient(circle at 90% 14%, rgba(232, 126, 88, 0.11), transparent 36%),
+        radial-gradient(circle at 82% 86%, rgba(217, 138, 28, 0.09), transparent 38%),
+        radial-gradient(circle at 16% 84%, rgba(191, 221, 179, 0.25), transparent 36%),
+        linear-gradient(165deg, var(--bg-paper) 0%, var(--bg-warm) 100%);
+      background-attachment: fixed;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 5px;
+      background: linear-gradient(
+        90deg,
+        var(--palm-green) 0%,
+        var(--palm-green) 34%,
+        var(--sun-amber) 34%,
+        var(--sun-amber) 67%,
+        var(--peach-coral) 67%,
+        var(--peach-coral) 100%
+      );
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .palm-emblem {
+      width: 62px;
+      height: 62px;
+      border-radius: 16px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #E8F5E0 0%, #FFF9EC 100%);
+      border: 1.5px solid var(--card-border-strong);
+      overflow: hidden;
+    }
+
+    .palm-emblem svg {
+      width: 54px;
+      height: 54px;
+      display: block;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--palm-green-ink);
+      margin: 0 0 4px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.42rem, 2.8vw, 1.98rem);
+      line-height: 1.22;
+      font-weight: 800;
+      color: var(--text-heading);
+      letter-spacing: -0.015em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: var(--subcard-bg);
+      border: 1.5px solid var(--card-border-strong);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-heading);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--palm-green);
+      color: #FFFDF7;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .meta-pill {
+      background: var(--subcard-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .meta-val {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      word-break: break-word;
+    }
+
+    .meta-val small {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .meta-val code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.85rem;
+      color: var(--palm-green-ink);
+      background: var(--header-sage);
+      border: 1px solid var(--header-sage-border);
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+
+    .policy-card {
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .lang-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--header-sage);
+      border: 1px solid var(--header-sage-border);
+      border-radius: 14px;
+      padding: 10px 16px;
+      margin-bottom: 20px;
+    }
+
+    .lang-tag {
+      display: inline-block;
+      background: var(--card-bg);
+      color: var(--palm-green-ink);
+      border: 1px solid var(--header-sage-border);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .summary-callout {
+      background: linear-gradient(135deg, #FFF7EB 0%, #F1F8EC 100%);
+      border: 1px solid var(--card-border-strong);
+      border-left: 4px solid var(--palm-green);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    .summary-callout strong {
+      color: var(--text-heading);
+    }
+
+    section.policy-section h2 {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin: 26px 0 8px;
+      padding: 2px 0 2px 12px;
+      border-left: 4px solid var(--palm-green);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    section.policy-section h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    section.policy-section h2:nth-of-type(3n+1) {
+      border-left-color: var(--palm-green);
+    }
+
+    section.policy-section h2:nth-of-type(3n+2) {
+      border-left-color: var(--peach-coral);
+    }
+
+    section.policy-section h2:nth-of-type(3n) {
+      border-left-color: var(--sun-amber);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-main);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-main);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text-heading);
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.87em;
+      background: var(--subcard-bg);
+      border: 1px solid var(--card-border-strong);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--peach-coral-ink);
+    }
+
+    a {
+      color: var(--palm-green-ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(42, 122, 59, 0.35);
+    }
+
+    a:hover {
+      color: var(--text-heading);
+      border-bottom-color: var(--text-heading);
+    }
+
+    .contact-box {
+      background: var(--subcard-bg);
+      border: 1px solid var(--card-border-strong);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 12px;
+    }
+
+    /* Crawler-safe visibility toggling: English stays visible by default on initial load */
+    body.mode-en #policy-vi {
+      display: none;
+    }
+
+    body.mode-vi #policy-en {
+      display: none;
+    }
+
+    body.mode-both #policy-en,
+    body.mode-both #policy-vi {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px 40px;
+      }
+
+      .hero,
+      .policy-card {
+        padding: 20px 18px;
+        border-radius: 20px;
+      }
+
+      .lang-switch {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .lang-btn {
+        flex: 1;
+        text-align: center;
+        padding: 8px 8px;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111827;
+        padding: 0;
+      }
+
+      .hero,
+      .policy-card,
+      .meta-pill,
+      .lang-banner,
+      .summary-callout,
+      .contact-box {
+        background: #FFFFFF;
+        color: #111827;
+        border-color: #CBD5E1;
+        box-shadow: none;
+      }
+
+      .lang-switch,
+      .palm-emblem {
+        display: none;
+      }
+
+      section.policy-section h2,
+      .eyebrow,
+      .lang-tag,
+      a {
+        color: #111827;
+      }
+
+      p,
+      li,
+      .meta-val,
+      .meta-val small,
+      .meta-label,
+      footer {
+        color: #111827;
+      }
+
+      .meta-val code,
+      code.inline {
+        color: #111827;
+        background: #F3F4F6;
+        border-color: #D1D5DB;
+      }
+
+      body.mode-en #policy-vi,
+      body.mode-vi #policy-en {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body class="mode-en">
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-row">
+          <div class="palm-emblem" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+              <defs>
+                <linearGradient id="palm-sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#c9e8ea"/>
+                  <stop offset="100%" stop-color="#faf5df"/>
+                </linearGradient>
+              </defs>
+              <rect width="128" height="128" rx="28" fill="url(#palm-sky)"/>
+              <path d="M58 22 Q24 2 4 24 Q28 22 58 28 Z" fill="#356f32" stroke="#543928" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M58 22 Q92 2 114 24 Q90 22 58 28 Z" fill="#2f642c" stroke="#543928" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M58 22 Q52 4 58 2 Q66 4 58 22 Z" fill="#4b8d3f" stroke="#543928" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M58 24 Q18 14 4 40 Q32 28 58 30 Z" fill="#5aa248" stroke="#543928" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M58 24 Q98 14 116 40 Q88 28 58 30 Z" fill="#4e943e" stroke="#543928" stroke-width="2.6" stroke-linejoin="round"/>
+              <rect x="46" y="23" width="24" height="22" rx="6" fill="#639a44" stroke="#543928" stroke-width="2.6"/>
+              <path d="M47 42 L24 56 M47 44 L29 63 M49 45 L38 66 M69 42 L92 56 M69 44 L87 63 M67 45 L78 66" stroke="#b5b254" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="38" cy="51" r="4" fill="#82b846" stroke="#543928" stroke-width="1.6"/>
+              <circle cx="33" cy="56" r="3.8" fill="#6e9e39" stroke="#543928" stroke-width="1.6"/>
+              <circle cx="78" cy="51" r="4" fill="#82b846" stroke="#543928" stroke-width="1.6"/>
+              <circle cx="83" cy="56" r="3.8" fill="#6e9e39" stroke="#543928" stroke-width="1.6"/>
+              <rect x="45" y="45" width="26" height="83" fill="#828c75" stroke="#424036" stroke-width="3"/>
+              <rect x="49" y="47" width="10" height="79" fill="#9aa38d"/>
+              <rect x="61" y="47" width="8" height="79" fill="#626b57"/>
+              <path d="M45 58 Q58 60 71 58 M45 73 Q58 75 71 73 M45 88 Q58 90 71 88 M45 103 Q58 105 71 103 M45 118 Q58 120 71 118" stroke="#cac7b8" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+              <path d="M91 108 Q109 114 111 98 Q112 86 107 80" stroke="#543928" stroke-width="9.5" stroke-linecap="round" fill="none"/>
+              <path d="M91 108 Q109 114 111 98 Q112 86 107 80" stroke="#b0a394" stroke-width="5.2" stroke-linecap="round" fill="none"/>
+              <path d="M70 67 Q69 88 71 106 Q87 112 98 100 Q105 84 94 68 Q83 60 70 67 Z" fill="#b0a394" stroke="#543928" stroke-width="3" stroke-linejoin="round"/>
+              <ellipse cx="74" cy="86" rx="4.2" ry="13" fill="#f5ede0"/>
+              <path d="M89 75 L98 77 M89 85 L100 86 M88 94 L97 96" stroke="#6e5e52" stroke-width="2.8" stroke-linecap="round"/>
+              <circle cx="87" cy="98" r="9.5" fill="#b0a394" stroke="#543928" stroke-width="2.4"/>
+              <circle cx="66" cy="105" r="4.8" fill="#f5ede0" stroke="#543928" stroke-width="2.4"/>
+              <path d="M83 71 L67 56" stroke="#543928" stroke-width="8.5" stroke-linecap="round"/>
+              <path d="M83 71 L67 56" stroke="#b0a394" stroke-width="5.2" stroke-linecap="round"/>
+              <circle cx="65" cy="55" r="4.8" fill="#f5ede0" stroke="#543928" stroke-width="2.4"/>
+              <polygon points="83,50 91,37 94,54" fill="#b0a394" stroke="#543928" stroke-width="2.6" stroke-linejoin="round"/>
+              <path d="M90 65 Q95 54 82 47 Q72 46 67 51 Q70 59 80 66 Z" fill="#b0a394" stroke="#543928" stroke-width="2.8" stroke-linejoin="round"/>
+              <ellipse cx="80" cy="54" rx="3.8" ry="2.8" fill="#f2c73d" stroke="#543928" stroke-width="1.6"/>
+              <ellipse cx="78.5" cy="53" rx="1.1" ry="2.2" fill="#543928"/>
+              <circle cx="68" cy="51" r="1.8" fill="#f08090"/>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Daemon Stack</p>
+            <h1 id="page-title">Paws Up The Palm - Privacy Policy &amp; Policies</h1>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-mode="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-mode="vi" aria-pressed="false">Tiếng Việt</button>
+          <button type="button" class="lang-btn" data-mode="both" aria-pressed="false">Both</button>
+        </div>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-pill">
+          <span class="meta-label">Application</span>
+          <span class="meta-val">Paws Up The Palm<small>Endless Areca-Palm Climbing Arcade</small></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Package ID</span>
+          <span class="meta-val"><code>vn.daemonstack.pawsupthepalm</code></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Developer</span>
+          <span class="meta-val">Daemon Stack</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Effective / Last Updated</span>
+          <span class="meta-val">December 16, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <section id="policy-en" class="policy-card policy-section" lang="en">
+      <div class="lang-banner">
+        <span class="lang-tag">English Version</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Applies to Android &amp; Google Play distribution</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>At a glance:</strong> Paws Up The Palm is a cozy offline single-player endless areca-palm climbing arcade game. The current release requires <strong>no</strong> account or sign-in, displays <strong>no</strong> third-party advertisements or in-app purchases, and does <strong>not</strong> collect, transmit, sell, or share any personal data. All climbing records, unlocked cats, accessories, upgrades, and audio toggles remain strictly local on your device.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy and Policies document explains how <strong>Daemon Stack</strong> ("we", "our", or "us") handles information and sets usage terms when you install or play <strong>Paws Up The Palm</strong> (Vietnamese title: <strong>Mèo Trèo Cây Cau</strong>; Android Package ID: <code class="inline">vn.daemonstack.pawsupthepalm</code>). By installing or playing Paws Up The Palm, you acknowledge the privacy practices and policies described on this page.
+      </p>
+
+      <h2>2. Information Collection and Use</h2>
+      <p>
+        Paws Up The Palm is designed with a privacy-first offline architecture. We do <strong>not</strong> require user registration, profiles, or sign-in, and we do <strong>not</strong> collect, transmit to external servers, store remotely, sell, or share any personally identifiable information or device telemetry, including:
+      </p>
+      <ul>
+        <li>Personal identifiers (name, email address, phone number, account ID, or mailing address);</li>
+        <li>Device or advertising identifiers (Google Advertising ID / AAID, IDFA, IMEI, MAC address, or Android ID);</li>
+        <li>Precise or approximate location data, contacts, photos, personal files, or network-transmitted crash logs and behavioral analytics.</li>
+      </ul>
+
+      <h2>3. Local Device Storage &amp; Data Deletion</h2>
+      <p>
+        To preserve your progression and preferences between play sessions, Paws Up The Palm stores strictly non-personal game data inside the application's private sandbox storage on your device (in the local configuration file <code class="inline">paws_up_the_palm_save.cfg</code> at <code class="inline">user://paws_up_the_palm_save.cfg</code>, with automatic one-time local migration from <code class="inline">meo_treo_cay_cau_save.cfg</code> when updating from an earlier build). Locally stored non-personal data includes only:
+      </p>
+      <ul>
+        <li>Gameplay progress: best climbed distance (<code class="inline">best_distance_m</code>), earned Dried Fish currency (<code class="inline">total_fish</code>), and total mouse encounters cleared (<code class="inline">total_mice_caught</code>);</li>
+        <li>Courtyard Shop progression earned through gameplay: unlocked and selected cat breeds (<em>Mèo Mướp Béo</em>, <em>Mèo Vàng Béo</em>, <em>Mèo Tam Thể</em>, <em>Mèo Nhị Thể Yếm Trắng</em>, <em>Mèo Xiêm</em>, and <em>Mèo Trắng Tuyết</em>), combinable accessories (<em>Red Bell Collar</em>, <em>Khăn Rằn Scarf</em>, <em>Areca Blossom</em>, and <em>Mini Nón Lá</em>), pre-run consumable counts (<em>Stamina Meal</em>, <em>Dry Catnip</em>, <em>Grilled Fish Scent</em>), and permanent upgrade levels (<em>Strong Claws</em>, <em>Clever Cat</em>, <em>Dried-Fish Hunter</em>);</li>
+        <li>Local audio settings: background music (<code class="inline">bgm_enabled</code>) and sound effects (<code class="inline">sfx_enabled</code>) on/off toggles.</li>
+      </ul>
+      <p>
+        <strong>How to delete your data:</strong> Because all saved state resides exclusively on your device and is never uploaded to any remote server, you can permanently erase all Paws Up The Palm data at any time via <em>Android Settings &rarr; Apps &rarr; Paws Up The Palm &rarr; Storage &rarr; Clear data</em>, or by uninstalling the application from your device.
+      </p>
+
+      <h2>4. Permissions &amp; Offline Operation</h2>
+      <p>
+        Paws Up The Palm runs 100% offline and requires no internet connection to play. All 2D vector artwork, procedural Foley sound effects, and synthesized folk background music are generated directly on your device without downloading or streaming external assets. The application requests zero sensitive system permissions—it does <strong>not</strong> access your camera, microphone, location, contacts, phone state, or external media storage (and only uses standard system haptic feedback where supported during gameplay).
+      </p>
+
+      <h2>5. Third-Party Services, Advertising &amp; In-App Purchases</h2>
+      <p>
+        The current release of Paws Up The Palm contains <strong>no</strong> third-party advertising networks, <strong>no</strong> analytics or crash-reporting SDKs, and <strong>no</strong> in-app purchase (IAP) or real-money billing SDKs—every cat breed, accessory, consumable, and upgrade in the Courtyard Shop is unlocked solely using in-game Dried Fish collected while climbing. When you install or update the game via Google Play Store, Google may independently collect standard distribution, licensing, or installation diagnostics governed by Google's own privacy policy.
+      </p>
+      <p>
+        If any future update to Paws Up The Palm introduces optional online features, advertising SDKs, or other third-party services, we will update this page and our Google Play Data Safety declarations prior to releasing that update.
+      </p>
+
+      <h2>6. Children's &amp; Family Privacy</h2>
+      <p>
+        Paws Up The Palm is suitable for general audiences and all ages. We do not knowingly collect, solicit, or store personal data from children or users of any age. Because the game collects zero personal information, displays no third-party advertisements, and makes no external network calls, it complies with applicable children's privacy regulations (including COPPA and GDPR-K) as well as Google Play Families and User Data policies.
+      </p>
+
+      <h2>7. Data Security &amp; User Rights</h2>
+      <p>
+        All locally saved game state is isolated inside your operating system's application sandbox and is never transmitted over any network by Paws Up The Palm. Because Daemon Stack neither collects nor stores personal data on external servers, you retain full, direct control over your local device data in alignment with global privacy frameworks such as the GDPR and CCPA.
+      </p>
+
+      <h2>8. Terms of Use &amp; Game Policies</h2>
+      <p>
+        By downloading and playing Paws Up The Palm, you agree to the following basic usage policies:
+      </p>
+      <ul>
+        <li><strong>License:</strong> Daemon Stack grants you a personal, non-exclusive, non-transferable, revocable license to install and play Paws Up The Palm for non-commercial personal entertainment.</li>
+        <li><strong>Fair &amp; Safe Play:</strong> All climbs, Courtyard Shop unlocks, pre-run consumables, and skill upgrades operate entirely locally with zero real-money gambling, zero loot boxes, and zero paid virtual currency.</li>
+        <li><strong>Original Creation Notice:</strong> Paws Up The Palm (Mèo Trèo Cây Cau) is an original 2D endless climbing game independently developed and published by Daemon Stack.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy and Policies page from time to time when adding new gameplay features or updating compliance disclosures. Any revisions will be posted on this page with an updated <em>Effective / Last Updated</em> date shown at the top.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have any questions, privacy requests, or feedback regarding Paws Up The Palm or these policies, please reach out to us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Daemon Stack</p>
+        <p><strong>Application:</strong> Paws Up The Palm (<code class="inline">vn.daemonstack.pawsupthepalm</code>)</p>
+        <p><strong>Support Email:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- VIETNAMESE VERSION -->
+    <section id="policy-vi" class="policy-card policy-section" lang="vi">
+      <div class="lang-banner">
+        <span class="lang-tag">Phiên bản Tiếng Việt</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Áp dụng cho ứng dụng Android trên Google Play &bull; Ngày 16 tháng 12 năm 2026</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>Tóm tắt nhanh:</strong> Paws Up The Palm (Mèo Trèo Cây Cau) là trò chơi leo cây vô tận chơi đơn ngoại tuyến (offline). Phiên bản hiện tại <strong>không</strong> yêu cầu tài khoản hay đăng nhập, <strong>không</strong> hiển thị quảng cáo bên thứ ba hay giao dịch mua hàng trong ứng dụng (IAP), và <strong>không</strong> thu thập, gửi đi, bán hay chia sẻ bất kỳ dữ liệu cá nhân nào. Mọi kỷ lục, cá khô, giống mèo, phụ kiện, nâng cấp và cài đặt âm thanh đều chỉ lưu cục bộ ngay trên thiết bị của bạn.
+      </div>
+
+      <h2>1. Giới thiệu chung</h2>
+      <p>
+        Tài liệu Chính sách Bảo mật &amp; Điều khoản này giải thích cách <strong>Daemon Stack</strong> ("chúng tôi") xử lý thông tin và quy định các chính sách sử dụng khi bạn cài đặt hoặc chơi trò chơi <strong>Paws Up The Palm</strong> (tên tiếng Việt: <strong>Mèo Trèo Cây Cau</strong>; Mã gói Android / Package ID: <code class="inline">vn.daemonstack.pawsupthepalm</code>). Khi cài đặt hoặc sử dụng trò chơi, bạn xác nhận đã đọc và đồng ý với các chính sách được mô tả tại trang này.
+      </p>
+
+      <h2>2. Thu thập và sử dụng thông tin</h2>
+      <p>
+        Paws Up The Palm được xây dựng theo kiến trúc ngoại tuyến ưu tiên quyền riêng tư. Trò chơi <strong>không</strong> yêu cầu đăng ký tài khoản hay đăng nhập, và <strong>không</strong> thu thập, gửi lên máy chủ ngoài, lưu trữ từ xa, bán hoặc chia sẻ bất kỳ thông tin nhận dạng cá nhân hay dữ liệu đo đạc thiết bị nào, bao gồm:
+      </p>
+      <ul>
+        <li>Thông tin cá nhân (họ tên, địa chỉ email, số điện thoại, mã tài khoản hoặc địa chỉ cư trú);</li>
+        <li>Mã định danh thiết bị hoặc mã quảng cáo (Google Advertising ID / AAID, IDFA, IMEI, địa chỉ MAC hoặc Android ID);</li>
+        <li>Dữ liệu vị trí chính xác hoặc tương đối, danh bạ, hình ảnh, tệp tin riêng tư trên máy hoặc báo cáo lỗi và dữ liệu theo dõi hành vi gửi qua mạng.</li>
+      </ul>
+
+      <h2>3. Lưu trữ cục bộ trên thiết bị &amp; Xóa dữ liệu</h2>
+      <p>
+        Để giữ nguyên thành tích leo cây và tùy chọn của bạn giữa các lần chơi, Paws Up The Palm chỉ lưu dữ liệu trò chơi phi cá nhân bên trong vùng nhớ hộp cát riêng (application sandbox) trên thiết bị của bạn (tại tệp cấu hình cục bộ <code class="inline">paws_up_the_palm_save.cfg</code> qua đường dẫn <code class="inline">user://paws_up_the_palm_save.cfg</code>, kèm cơ chế tự động chuyển dữ liệu một lần ngay trên máy từ tệp cũ <code class="inline">meo_treo_cay_cau_save.cfg</code> khi nâng cấp). Dữ liệu lưu cục bộ chỉ bao gồm:
+      </p>
+      <ul>
+        <li>Thành tích chơi: kỷ lục độ cao leo cây (<code class="inline">best_distance_m</code>), tổng số Cá Khô tích lũy (<code class="inline">total_fish</code>) và số lượt chạm trán bầy chuột hoàn thành (<code class="inline">total_mice_caught</code>);</li>
+        <li>Tiến trình Cửa hàng Sân Nhà kiếm được khi chơi: giống mèo đã mở khóa và đang chọn (<em>Mèo Mướp Béo</em>, <em>Mèo Vàng Béo</em>, <em>Mèo Tam Thể</em>, <em>Mèo Nhị Thể Yếm Trắng</em>, <em>Mèo Xiêm</em>, <em>Mèo Trắng Tuyết</em>), các phụ kiện kết hợp (<em>Vòng Cổ Lục Lạc Đỏ</em>, <em>Khăn Rằn Nhỏ</em>, <em>Hoa Cau Cài Tai</em>, <em>Nón Lá Tí Hon</em>), vật phẩm trước ván (<em>Bữa Cá No Nê</em>, <em>Nhúm Cỏ Mèo Khô</em>, <em>Hương Cá Nướng</em>) và cấp độ nâng cấp vĩnh viễn (<em>Móng Vuốt Chắc Khỏe</em>, <em>Mèo Tinh Ranh</em>, <em>Thợ Săn Cá Khô</em>);</li>
+        <li>Cài đặt âm thanh cục bộ: trạng thái bật/tắt nhạc nền (<code class="inline">bgm_enabled</code>) và hiệu ứng âm thanh (<code class="inline">sfx_enabled</code>).</li>
+      </ul>
+      <p>
+        <strong>Cách xóa dữ liệu:</strong> Vì toàn bộ dữ liệu lưu chỉ nằm trên thiết bị của bạn và không bao giờ được tải lên máy chủ ngoài, bạn có thể xóa vĩnh viễn toàn bộ dữ liệu của Paws Up The Palm bất cứ lúc nào tại <em>Cài đặt Android &rarr; Ứng dụng &rarr; Paws Up The Palm &rarr; Lưu trữ &rarr; Xóa dữ liệu</em>, hoặc gỡ cài đặt ứng dụng khỏi thiết bị.
+      </p>
+
+      <h2>4. Quyền truy cập &amp; Hoạt động ngoại tuyến</h2>
+      <p>
+        Paws Up The Palm hoạt động ngoại tuyến 100% và không yêu cầu kết nối Internet khi chơi. Toàn bộ đồ họa vector 2D, hiệu ứng âm thanh Foley và nhạc nền dân gian đều được tổng hợp trực tiếp trên thiết bị mà không tải tài nguyên từ bên ngoài. Ứng dụng không yêu cầu bất kỳ quyền hệ thống nhạy cảm nào—trò chơi <strong>không</strong> truy cập máy ảnh (Camera), micro, vị trí địa lý, danh bạ, trạng thái cuộc gọi hay bộ nhớ phương tiện ngoài (và chỉ dùng rung phản hồi nhẹ tiêu chuẩn của thiết bị nếu được hỗ trợ khi chơi).
+      </p>
+
+      <h2>5. Dịch vụ bên thứ ba, Quảng cáo &amp; Giao dịch trong ứng dụng</h2>
+      <p>
+        Phiên bản Paws Up The Palm hiện tại <strong>không</strong> tích hợp mạng quảng cáo bên thứ ba, <strong>không</strong> gắn SDK phân tích hay theo dõi hành vi, và <strong>không</strong> tích hợp cổng thanh toán mua hàng trong ứng dụng (IAP)—toàn bộ giống mèo, phụ kiện, vật phẩm và nâng cấp trong cửa hàng đều mở bằng Cá Khô kiếm được khi leo cây. Lưu ý rằng khi bạn tải hoặc cập nhật ứng dụng qua Google Play Store, Google có thể xử lý dữ liệu chẩn đoán phân phối/cài đặt tiêu chuẩn theo chính sách bảo mật riêng của Google.
+      </p>
+      <p>
+        Nếu các bản cập nhật trong tương lai của Paws Up The Palm có bổ sung tính năng trực tuyến tùy chọn, quảng cáo hoặc dịch vụ bên thứ ba, chúng tôi sẽ cập nhật trang này và khai báo lại mục An toàn dữ liệu (Data Safety) trên Google Play Console trước khi phát hành bản cập nhật đó.
+      </p>
+
+      <h2>6. Quyền riêng tư của trẻ em &amp; Gia đình</h2>
+      <p>
+        Paws Up The Palm phù hợp cho mọi lứa tuổi. Chúng tôi không chủ đích thu thập, yêu cầu hay lưu trữ thông tin cá nhân từ trẻ em hoặc người dùng ở bất kỳ độ tuổi nào. Vì trò chơi không thu thập dữ liệu cá nhân, không hiển thị quảng cáo bên thứ ba và không kết nối mạng ra ngoài, ứng dụng tuân thủ các quy định bảo vệ quyền riêng tư trẻ em hiện hành (gồm COPPA và GDPR-K) cũng như chính sách Gia đình và Dữ liệu người dùng của Google Play.
+      </p>
+
+      <h2>7. Bảo mật dữ liệu &amp; Quyền của người dùng</h2>
+      <p>
+        Toàn bộ dữ liệu lưu trạng thái trò chơi được cách ly an toàn trong hộp cát (application sandbox) của hệ điều hành và không bao giờ được Paws Up The Palm truyền qua mạng. Vì Daemon Stack không thu thập hay lưu giữ dữ liệu cá nhân trên máy chủ ngoài, bạn hoàn toàn trực tiếp làm chủ dữ liệu cục bộ trên thiết bị của mình phù hợp với các khung bảo vệ quyền riêng tư như GDPR và CCPA.
+      </p>
+
+      <h2>8. Điều khoản Sử dụng &amp; Chính sách Trò chơi</h2>
+      <p>
+        Khi tải xuống và chơi Paws Up The Palm, bạn đồng ý với các quy tắc sử dụng cơ bản sau:
+      </p>
+      <ul>
+        <li><strong>Quyền sử dụng:</strong> Daemon Stack cấp cho bạn quyền sử dụng cá nhân, không độc quyền, không chuyển nhượng và có thể thu hồi để cài đặt và chơi Paws Up The Palm phục vụ giải trí phi thương mại.</li>
+        <li><strong>Trải nghiệm công bằng &amp; an toàn:</strong> Mọi lượt chơi, mở khóa mèo, phụ kiện, vật phẩm và kỹ năng trong Cửa hàng Sân Nhà đều hoạt động hoàn toàn cục bộ, không cờ bạc ăn tiền thật, không hộp quà may rủi (loot box) và không tiền ảo trả phí.</li>
+        <li><strong>Sáng tạo độc lập:</strong> Paws Up The Palm (Mèo Trèo Cây Cau) là trò chơi leo cây 2D nguyên bản do Daemon Stack độc lập phát triển và phát hành.</li>
+      </ul>
+
+      <h2>9. Thay đổi Chính sách</h2>
+      <p>
+        Chúng tôi có thể cập nhật trang Chính sách Bảo mật &amp; Điều khoản này theo thời gian khi bổ sung tính năng mới hoặc cập nhật thông tin tuân thủ. Mọi sửa đổi sẽ được công bố tại đây kèm mốc ngày <em>Cập nhật gần nhất</em> mới ở phần đầu trang.
+      </p>
+
+      <h2>10. Liên hệ</h2>
+      <p>
+        Nếu bạn có bất kỳ câu hỏi, yêu cầu về quyền riêng tư hoặc góp ý nào liên quan đến Paws Up The Palm và các chính sách này, vui lòng liên hệ với chúng tôi:
+      </p>
+      <div class="contact-box">
+        <p><strong>Nhà phát triển:</strong> Daemon Stack</p>
+        <p><strong>Ứng dụng:</strong> Paws Up The Palm (<code class="inline">vn.daemonstack.pawsupthepalm</code>)</p>
+        <p><strong>Email hỗ trợ:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Daemon Stack &mdash; Paws Up The Palm (<code class="inline">vn.daemonstack.pawsupthepalm</code>)
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var body = document.body;
+      var pageTitle = document.getElementById("page-title");
+      var buttons = document.querySelectorAll(".lang-btn[data-mode]");
+
+      function setMode(mode) {
+        if (mode !== "en" && mode !== "vi" && mode !== "both") {
+          mode = "en";
+        }
+        body.classList.remove("mode-en", "mode-vi", "mode-both");
+        body.classList.add("mode-" + mode);
+
+        for (var i = 0; i < buttons.length; i++) {
+          var btn = buttons[i];
+          var active = btn.getAttribute("data-mode") === mode;
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        }
+
+        if (pageTitle) {
+          if (mode === "vi") {
+            pageTitle.textContent = "Paws Up The Palm - Chính Sách Bảo Mật & Điều Khoản";
+            document.title = "Chính Sách Bảo Mật & Điều Khoản - Paws Up The Palm | Daemon Stack";
+          } else if (mode === "both") {
+            pageTitle.textContent = "Paws Up The Palm - Privacy Policy / Chính Sách Bảo Mật";
+            document.title = "Privacy Policy & Terms - Paws Up The Palm | Daemon Stack";
+          } else {
+            pageTitle.textContent = "Paws Up The Palm - Privacy Policy & Policies";
+            document.title = "Privacy Policy & Terms - Paws Up The Palm | Daemon Stack";
+          }
+        }
+      }
+
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].addEventListener("click", function () {
+          setMode(this.getAttribute("data-mode"));
+        });
+      }
+
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var qLang = params.get("lang");
+        var hash = (window.location.hash || "").replace("#", "").toLowerCase();
+        if (qLang === "vi" || qLang === "both" || qLang === "en") {
+          setMode(qLang);
+        } else if (hash === "vi" || hash === "policy-vi") {
+          setMode("vi");
+        } else if (hash === "both") {
+          setMode("both");
+        }
+      } catch (err) {
+        setMode("en");
+      }
+    })();
+  </script>
+</body>
+</html>
